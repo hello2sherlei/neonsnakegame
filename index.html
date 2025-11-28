@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="ui-panel">
+            <h1>NEON SNAKE</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">SCORE</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">HIGH SCORE</span>
+                    <span id="high-score">0</span>
+                </div>
+            </div>
+            <div class="speed-control">
+                <label for="speed-slider">SPEED</label>
+                <input type="range" id="speed-slider" min="50" max="200" value="100" step="10">
+                <div class="speed-labels">
+                    <span>SLOW</span>
+                    <span>FAST</span>
+                </div>
+            </div>
+            <button id="start-btn">START GAME</button>
+        </div>
+        <div class="game-board-wrapper">
+            <canvas id="game-board" width="400" height="400"></canvas>
+            <div id="game-over-screen" class="hidden">
+                <h2>GAME OVER</h2>
+                <p>Final Score: <span id="final-score">0</span></p>
+                <button id="restart-btn">PLAY AGAIN</button>
+            </div>
+        </div>
+        <div class="controls-hint">
+            <p>Use <span>WASD</span> or <span>ARROW KEYS</span> to move</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
